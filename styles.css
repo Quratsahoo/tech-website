@@ -59,8 +59,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .contact-form{background:#fff}
 .field input,.field select,.field textarea{border-color:#d3d3d3}
 
-.site-nav{gap:clamp(9px,1vw,15px);font-size:12px}.nav-group{position:relative}.nav-group summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;white-space:nowrap}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary span{color:var(--teal);font-size:17px;line-height:1}.nav-group[open] summary,.nav-group summary:hover{color:var(--teal)}.nav-group summary:focus-visible{outline:3px solid #f47920;outline-offset:5px}.nav-dropdown{position:absolute;top:calc(100% + 20px);left:-18px;z-index:30;width:280px;max-height:min(70vh,620px);overflow:auto;display:grid;gap:0;padding:10px;background:white;box-shadow:0 18px 35px #20222133;border-top:3px solid #f47920}.nav-dropdown a{display:block;padding:10px 12px;font-size:12px;line-height:1.35;color:var(--ink)}.nav-dropdown a:hover,.nav-dropdown a[aria-current=page]{background:#fff0e5;color:var(--teal)}.nav-group:nth-child(n+6) .nav-dropdown{left:auto;right:-18px}
+.site-nav{gap:clamp(9px,1vw,15px);font-size:12px}.nav-group{position:relative}.nav-group summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;white-space:nowrap}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary span{color:var(--teal);font-size:17px;line-height:1}.nav-group[open] summary,.nav-group summary:hover{color:var(--teal)}.nav-group summary:focus-visible{outline:3px solid #f47920;outline-offset:5px}.nav-dropdown{position:absolute;top:calc(100% + 20px);left:-18px;z-index:30;width:280px;max-height:min(70vh,620px);overflow:auto;display:grid;gap:0;padding:10px;background:white;box-shadow:0 18px 35px #20222133;border-top:3px solid #f47920}.nav-group:not([open]) .nav-dropdown{display:none}.nav-dropdown a{display:block;padding:10px 12px;font-size:12px;line-height:1.35;color:var(--ink)}.nav-dropdown a:hover,.nav-dropdown a[aria-current=page]{background:#fff0e5;color:var(--teal)}.nav-group:nth-child(n+6) .nav-dropdown{left:auto;right:-18px}
 .detail-heading,.related-section h2{font-size:clamp(36px,4vw,56px);font-weight:600}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.detail-card{background:white;border-top:3px solid #f47920;padding:30px;min-height:245px}.detail-card h3{font-size:25px;margin:26px 0 12px}.detail-card p{color:var(--muted);margin:0}.related-section{background:#f3f3f3}.related-links{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}.related-links a{display:flex;justify-content:space-between;gap:18px;background:white;border-bottom:1px solid #dedede;padding:17px 20px;font-weight:700;font-size:14px}.related-links a:hover{color:var(--teal);border-color:#f47920}
 @media(max-width:1100px){.site-nav{gap:15px;font-size:12px}.brand{font-size:16px}.nav-contact{gap:10px;padding:10px 12px}}
 @media(max-width:1240px){.menu-toggle{display:flex;width:44px;height:44px;flex-direction:column;justify-content:center;gap:5px;border:0;background:transparent;padding:10px}.menu-toggle span{width:24px;height:2px;background:var(--dark);display:block}.site-nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;flex-direction:column;align-items:stretch;gap:0;padding:12px 19px 20px;box-shadow:0 14px 22px #20222126;max-height:calc(100vh - 75px);overflow-y:auto}.site-nav.is-open{display:flex}.site-nav a{padding:12px}.site-nav .nav-contact{margin-top:8px;justify-content:space-between}.nav-group summary{padding:12px}.nav-dropdown,.nav-group:nth-child(n+6) .nav-dropdown{position:static;width:auto;max-height:none;box-shadow:none;border:0;border-left:2px solid #f47920;margin:0 0 8px 14px;padding:0 0 0 8px}.nav-dropdown a{padding:9px 12px}}
 @media(max-width:760px){.site-nav{max-height:calc(100vh - 75px);overflow-y:auto}.nav-group summary{padding:12px}.nav-dropdown,.nav-group:nth-child(n+6) .nav-dropdown{position:static;width:auto;max-height:none;box-shadow:none;border:0;border-left:2px solid #f47920;margin:0 0 8px 14px;padding:0 0 0 8px}.nav-dropdown a{padding:9px 12px}.detail-grid{grid-template-columns:1fr}.detail-card{min-height:0}.related-links{grid-template-columns:1fr}}
+
+.hero-art{background:url('assets/office-worker.jpg') center/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.art-disc{display:none}
+.service-a{background:linear-gradient(180deg,#1b191977,#1b1919e6),url('assets/meeting-room.jpg') center/cover no-repeat}
+.service-b{background:linear-gradient(180deg,#1b191977,#1b1919e6),url('assets/server-rack.jpg') center/cover no-repeat}
+.service-c{background:linear-gradient(180deg,#1b191977,#1b1919e6),url('assets/server-technician.jpg') center/cover no-repeat}
+.service-visual{display:none}
+.feature-art{background:linear-gradient(#211b1880,#211b18a3),url('assets/office-seating.jpg') center/cover no-repeat}
+.feature-art:before{background:none}
+.feature-circle{display:none}
+.project-one .project-pattern{background:url('assets/office-seating.jpg') center/cover no-repeat}
+.project-two .project-pattern{background:url('assets/hotel-lobby.jpg') center/cover no-repeat}
+.scenario-art:before,.scenario-art:after{display:none}
+.scenario-art-one{background:url('assets/office-seating.jpg') center/cover no-repeat}
+.scenario-art-two{background:url('assets/hotel-lobby.jpg') center/cover no-repeat}
+.scenario-art-three{background:url('assets/auditorium.jpg') center/cover no-repeat}
+.scenario-art-four{background:url('assets/meeting-room.jpg') center/cover no-repeat}
+.page-hero{background:linear-gradient(90deg,#202221f2 0%,#202221df 45%,#2022218a 100%),url('assets/office-worker.jpg') center/cover no-repeat}
+.page-hero--company,.page-hero--contact{background-image:linear-gradient(90deg,#202221f2 0%,#202221df 45%,#2022218a 100%),url('assets/office-seating.jpg')}
+.page-hero--solutions{background-image:linear-gradient(90deg,#202221f2 0%,#202221df 45%,#2022218a 100%),url('assets/server-rack.jpg')}
+.page-hero--projects{background-image:linear-gradient(90deg,#202221f2 0%,#202221df 45%,#2022218a 100%),url('assets/auditorium.jpg')}
+.page-hero-shape{display:none}
+.disclaimer a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:760px){.hero-art{inset:0;mask-image:none;opacity:.3}.page-hero{background-position:center}}
+.hero h1{font-size:clamp(55px,7vw,105px);max-width:1050px}
+.sector-heading{margin-top:75px}
+.solution-row .text-link{margin-top:18px}
+.contact-grid>div>p a{color:var(--teal)}

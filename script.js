@@ -16,7 +16,7 @@ const navLink = (page) => {
 navigation.innerHTML = [
   navLink({ label: 'Home', path: 'index.html' }),
   ...window.siteMap.map((group) => `<details class="nav-group"><summary>${escapeHtml(group.label)}<span aria-hidden="true">⌄</span></summary><div class="nav-dropdown">${group.overview ? navLink({ label: `All ${group.label}`, path: group.overview }) : ''}${group.pages.map(navLink).join('')}</div></details>`),
-  `<a class="nav-contact" href="${rootPath}contact.html"${window.location.pathname.endsWith('/contact.html') ? ' aria-current="page"' : ''}>Let's talk <span aria-hidden="true">↗</span></a>`,
+  `<a class="nav-contact" href="${rootPath}contact.html"${window.location.pathname.endsWith('/contact.html') ? ' aria-current="page"' : ''}>Contact <span aria-hidden="true">↗</span></a>`,
 ].join('');
 
 const navGroups = navigation.querySelectorAll('.nav-group');
